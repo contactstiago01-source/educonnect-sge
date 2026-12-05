@@ -44,3 +44,5 @@ Esta versão utiliza listas em memória: os dados são perdidos ao encerrar o pr
 
 ---
 Desenvolvido por **Tiago Caetano Melo** — Análise e Desenvolvimento de Sistemas.
+
+<!-- CI valida compilação e testes em Java 21. -->
