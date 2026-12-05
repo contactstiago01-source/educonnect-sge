@@ -1,0 +1,5 @@
+package br.com.educonnect;
+import br.com.educonnect.model.*;import br.com.educonnect.repository.*;import br.com.educonnect.service.SGEService;import br.com.educonnect.ui.Menu;import java.util.Scanner;
+public class Main{
+ public static void main(String[] args){System.out.println("====================================\nEDUCONNECT | SISTEMA DE GESTÃO EDUCACIONAL\nProjeto acadêmico: Tiago Caetano Melo\n====================================");AlunoRepository a=new AlunoRepository();ProfessorRepository p=new ProfessorRepository();CursoRepository c=new CursoRepository();TurmaRepository t=new TurmaRepository();SGEService service=new SGEService(a,p,c,t);Administrador admin=new Administrador("Administrador do Sistema","admin","admin2026");System.out.println("Autenticação de exemplo: "+(admin.autenticar("admin","admin2026")?"OK":"FALHA"));try(Scanner sc=new Scanner(System.in)){new Menu(sc,service).iniciar();}}
+}
