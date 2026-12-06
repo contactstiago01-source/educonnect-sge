@@ -29,7 +29,7 @@ Ela permite testar no navegador os fluxos das sete fases: cadastros de alunos, p
 ## Funcionalidades Java
 - Cadastro de alunos, professores e cursos presenciais/EAD
 - Criação de turmas, matrícula e remoção de alunos
-- Validação de matrícula numérica entre 4 e 10 dígitos, duplicidade e compatibilidade entre curso e turma
+- Validação de matrícula com 4 a 10 números ou formato acadêmico com hífen (ex.: 25116821-5), duplicidade e compatibilidade entre curso e turma
 - Registro de avaliações com notas de 0 a 10
 - Autenticação por interface e perfis de usuário
 - Relatórios polimórficos
