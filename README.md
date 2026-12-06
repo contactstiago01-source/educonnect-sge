@@ -26,6 +26,13 @@ Aplicação de console desenvolvida para praticar classes e objetos, associaçõ
 - Dados fictícios para demonstração acadêmica
 - Testes automatizados de regras principais
 
+## Identificação acadêmica
+- Estudante: Tiago Caetano Melo
+- Disciplina: Imersão Profissional Aplicando Orientação a Objetos
+- O R.A. é mantido somente no template privado de entrega, não no repositório público.
+
+**Roteiro de execução e prints:** [docs/roteiro-de-testes-mapa.md](docs/roteiro-de-testes-mapa.md)
+
 ## Executar
 Requer JDK 21 e Maven:
 
