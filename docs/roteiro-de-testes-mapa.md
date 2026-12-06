@@ -39,7 +39,7 @@ No menu, cadastre um curso, um professor e um aluno, nesta ordem:
 - Opção 2: professor.
 - Opção 3: aluno, informando o código do curso criado.
 
-A matrícula do aluno deve conter de 4 a 10 números. Teste também uma matrícula com 3 dígitos e outra com 11 dígitos: ambas devem ser rejeitadas. A captura deve mostrar as mensagens `[OK]` de cadastro. O código-fonte correspondente está em `model/Aluno.java`, `model/Professor.java` e `model/Curso.java`.
+A matrícula aceita de 4 a 10 números ou o formato acadêmico com hífen `12345678-9` (exemplo: `25116821-5`). Teste também uma matrícula com 3 dígitos e outra com 11 dígitos: ambas devem ser rejeitadas. A captura deve mostrar as mensagens `[OK]` de cadastro. O código-fonte correspondente está em `model/Aluno.java`, `model/Professor.java` e `model/Curso.java`.
 
 Nome sugerido: `01-fase-1-classes-objetos.png`.
 
