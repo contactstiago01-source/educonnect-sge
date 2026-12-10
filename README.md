@@ -1,63 +1,77 @@
-# EduConnect — Sistema de Gestão Educacional (SGE)
+# EduConnect | Sistema de Gestão Educacional
 
-**Projeto acadêmico — Programação Orientada a Objetos em Java**
+[![Java 21](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk)](https://www.java.com/)
+[![Maven](https://img.shields.io/badge/Maven-build-C71A36?logo=apachemaven)](https://maven.apache.org/)
+[![JUnit 5](https://img.shields.io/badge/JUnit-5-25A162?logo=junit5)](https://junit.org/junit5)
 
-Aplicação Java de console desenvolvida para praticar classes e objetos, associações, encapsulamento, herança, polimorfismo, interfaces, abstração e organização em camadas.
+**Categoria:** Projeto acadêmico  
+**Área:** Análise e Desenvolvimento de Sistemas | Programação Orientada a Objetos
 
-## Ambiente web para demonstração e testes
+Sistema de Gestão Educacional desenvolvido para aplicar fundamentos de orientação a objetos em um cenário acadêmico: cadastro de pessoas e cursos, organização de turmas, avaliações, autenticação e relatórios.
 
-A interface web funcional está publicada em **GitHub Pages**:
+## Ambiente de testes no navegador
 
-https://contactstiago01-source.github.io/educonnect-sge/
+**[Acessar a interface web](https://contactstiago01-source.github.io/educonnect-sge/)**
 
-Ela permite testar no navegador os fluxos das sete fases: cadastros de alunos, professores e cursos; turmas e matrículas; avaliações com validação de notas; modalidades presencial/EAD; autenticação demonstrativa; relatórios; e visualização da arquitetura.
+A interface permite explorar fluxos relacionados às sete fases do trabalho. Ela é uma implementação independente em HTML, CSS e JavaScript e utiliza `localStorage` do navegador.
 
-**Limite técnico:** a interface web é uma implementação independente em HTML, CSS e JavaScript, com dados persistidos somente no localStorage do navegador. GitHub Pages não executa o programa Java nem fornece banco de dados compartilhado ou autenticação segura. O código Java abaixo continua sendo a aplicação principal da atividade e deve ser avaliado pelo repositório e pelo pipeline de testes.
+> **Importante:** GitHub Pages não executa Java. A interface web não substitui a aplicação Java. A implementação Java e seus testes automatizados estão no código-fonte deste repositório.
 
-## Tecnologias Java
+## Funcionalidades da aplicação Java
+
+- Modelagem de alunos, professores e cursos.
+- Criação de turmas e gerenciamento de alunos matriculados.
+- Registro e validação de avaliações com notas de 0 a 10.
+- Especialização de cursos presenciais e EAD por herança.
+- Contratos de autenticação, abstração e perfis de usuário.
+- Relatórios com uso de polimorfismo.
+- Organização em camadas e testes automatizados.
+- Validação de matrícula: 4 a 10 números ou formato acadêmico com hífen.
+
+## Tecnologias
+
 - Java 21
 - Maven
 - JUnit 5
 - GitHub Actions
+- HTML, CSS e JavaScript na interface web complementar
 
-## Arquitetura
-- `model`: entidades acadêmicas e contratos
-- `repository`: armazenamento temporário em memória
-- `service`: regras de negócio
-- `ui`: menu interativo por terminal
+## Organização do código
 
-## Funcionalidades Java
-- Cadastro de alunos, professores e cursos presenciais/EAD
-- Criação de turmas, matrícula e remoção de alunos
-- Validação de matrícula com 4 a 10 números ou formato acadêmico com hífen (ex.: 25116821-5), duplicidade e compatibilidade entre curso e turma
-- Registro de avaliações com notas de 0 a 10
-- Autenticação por interface e perfis de usuário
-- Relatórios polimórficos
-- Dados fictícios para demonstração acadêmica
-- Testes automatizados de regras principais
+```text
+educonnect-sge/
+├── .github/workflows/   # Integração contínua e publicação
+├── docs/                # Roteiros e documentação
+├── src/
+│   ├── main/java/       # Código-fonte da aplicação
+│   └── test/java/       # Testes automatizados
+├── pom.xml
+└── README.md
+```
 
-## Identificação acadêmica
-- Estudante: Tiago Caetano Melo
-- Disciplina: Imersão Profissional Aplicando Orientação a Objetos
-- O R.A. é mantido somente no template privado de entrega, não no repositório público.
+A estrutura detalhada das classes está organizada nos pacotes `model`, `repository`, `service` e `ui`.
 
-**Roteiro de execução e prints:** [docs/roteiro-de-testes-mapa.md](docs/roteiro-de-testes-mapa.md)
+## Executar localmente
 
-## Executar aplicação Java
-Requer JDK 21 e Maven:
+Requisitos: JDK 21 e Maven instalados e configurados.
 
 ```bash
 mvn clean verify
 mvn exec:java
 ```
 
-O workflow **Java CI** executa compilação e testes automaticamente em cada push e pull request para `main`. A publicação web é executada pelo workflow **Deploy EduConnect Test Page**.
+O workflow **Java CI** executa a verificação e os testes em alterações na branch principal e em pull requests.
 
-## Dados e segurança
-O repositório público não contém a matrícula acadêmica real do estudante. Os dados de exemplo são fictícios. A credencial administrativa no código Java e as credenciais de demonstração do site são exclusivamente didáticas e não devem ser usadas em sistemas reais.
+## Documentação da atividade
 
-## Escopo da entrega
-A aplicação Java utiliza listas em memória e perde os dados ao encerrar o programa. A interface web utiliza localStorage e mantém os dados apenas no navegador atual. Nenhuma das duas versões usa banco de dados remoto nesta etapa.
+Consulte o [roteiro de testes e evidências das fases](docs/roteiro-de-testes-mapa.md).
+
+## Limitações conhecidas
+
+A aplicação Java utiliza armazenamento em memória nesta etapa. A interface web complementar salva os dados somente no navegador atual. Não há banco de dados remoto nem autenticação de produção.
+
+As credenciais e os dados de exemplo são exclusivamente didáticos.
 
 ---
-Desenvolvido por **Tiago Caetano Melo** — Análise e Desenvolvimento de Sistemas.
+
+Projeto acadêmico de **Tiago Caetano Melo** — Análise e Desenvolvimento de Sistemas.
